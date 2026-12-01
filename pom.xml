@@ -9,6 +9,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.release>17</maven.compiler.release>
         <serenity.version>4.2.34</serenity.version>
+        <parallel.forks>7</parallel.forks>
     </properties>
     <dependencies>
         <dependency>
@@ -65,6 +66,8 @@
                 <version>3.5.2</version>
                 <configuration>
                     <includes><include>**/*IT.java</include></includes>
+                    <forkCount>${parallel.forks}</forkCount>
+                    <reuseForks>true</reuseForks>
                 </configuration>
                 <executions>
                     <execution>

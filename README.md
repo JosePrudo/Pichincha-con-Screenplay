@@ -19,6 +19,19 @@ Desde la raíz del proyecto:
 mvn verify
 ```
 
+Las siete secciones tienen escenarios independientes que Maven ejecuta en
+paralelo, con hasta siete procesos y un navegador aislado por escenario. Como
+el simulador es secuencial, cada prueba completa primero las secciones
+anteriores que necesita. Los recorridos integrales y la prueba de regreso se
+mantienen; también se ejecutan dentro del mismo límite de procesos.
+
+Para ajustar la concurrencia según los recursos disponibles, por ejemplo a
+dos procesos:
+
+```powershell
+mvn verify "-Dparallel.forks=2"
+```
+
 Chrome se ejecuta en modo headless. Para usar otro entorno del simulador:
 
 ```powershell

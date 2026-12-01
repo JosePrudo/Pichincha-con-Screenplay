@@ -5,6 +5,6 @@ import net.serenitybdd.cucumber.CucumberWithSerenity;
 import org.junit.runner.RunWith;
 
 @RunWith(CucumberWithSerenity.class)
-@CucumberOptions(features = "src/test/resources/features", glue = "com.pichincha.steps")
+@CucumberOptions(features = "src/test/resources/features/simulacion.feature", glue = "com.pichincha.steps")
 public class SimulacionIT {
 }
