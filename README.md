@@ -13,6 +13,23 @@ obligatorios y la conservación de datos al volver.
 
 ## Ejecución
 
+### Desde VS Code
+
+Abre la carpeta que contiene `pom.xml` como proyecto en VS Code, con las
+extensiones de Java instaladas. Abre `src/test/java/com/pichincha/EjecutarSuite.java`
+y pulsa **Run Java** sobre el método `main`. Este ejecutor llama a `mvn verify`:
+lanza los runners en procesos paralelos y genera el informe al final. El
+resultado y los errores aparecen en la terminal de VS Code.
+
+Para ejecutar una sola sección desde el editor, abre su runner (`ProyectoIT`,
+`FinanzasIT`, `PersonalizaIT`, `ResultadosIT`, `CapacidadesIT`, `ContactoIT` o
+`ConfirmacionIT`) y pulsa **Run Test**. También puedes ejecutar `SimulacionIT`
+para los recorridos completos. Estas ejecuciones individuales desde el editor
+no agregan automáticamente el informe HTML; usa el ejecutor de la suite o
+Maven para generarlo.
+
+### Desde la terminal
+
 Desde la raíz del proyecto:
 
 ```powershell
